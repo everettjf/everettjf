@@ -8,6 +8,7 @@
 
 ## Featured Projects
 
+*   🐧 **[RiftVM](https://github.com/riftvm/riftvm)** - Native Omarchy and macOS virtual machines for Apple silicon Macs.
 *   🦀 **[MicroClaw](https://github.com/microclaw/microclaw)** - Rewrite OpenClaw with Rust.
 *   🧩 **[Liney](https://github.com/everettjf/liney)** - Yet another terminal for vibe coding.
 *   ✍️ **[ScriptWidget](https://github.com/everettjf/scriptwidget)** - Create native widgets for iOS & macOS using JavaScript and a JSX-like syntax.
