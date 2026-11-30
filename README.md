@@ -1,12 +1,8 @@
 # Hi, I'm Everett 👋
 
-📱 **iOS Developer & Full-Stack Engineer** | 🤖 **Exploring AI Tooling**
-
-> An experienced iOS developer with a passion for the full stack. Currently diving deep into the world of AI, building innovative tools and experimenting with the future of software development. I enjoy vibe coding, 3D printing, and am always happy to chat!
+📱 **Full-Stack Engineer** | 🤖 **Exploring AI Tooling**
 
 🚀 **[https://asp.run](https://asp.run)** – My happy home for crafting innovative and useful applications.
-
-## Featured Projects
 
 *   🐧 **[ChatComputer](https://github.com/chatcomputer/chatcomputer)** - A private macOS virtual machine on your Mac, operated by an AI agent.
 *   🦀 **[MicroClaw](https://github.com/microclaw/microclaw)** - Rewrite OpenClaw with Rust.
@@ -17,7 +13,3 @@
 *   🦀 **[atosl-rs](https://github.com/everettjf/atosl-rs)** - A Rust-based replacement for Apple's `atos` tool on Linux for symbolication.
 *   🧩 **[WasmPatch](https://github.com/everettjf/wasmpatch)** - A patch module for iOS/macOS apps using WebAssembly.
 *   🍎 **[AppleTrace](https://github.com/everettjf/appletrace)** - A powerful tool for tracing Objective-C method calls.
-
-## Connect
-
-*   💼 **Website:** [https://asp.run](https://asp.run) (was xnu.app)
